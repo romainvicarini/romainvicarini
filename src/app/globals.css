@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0d0b1f;
+  --foreground: #f4f2ff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: radial-gradient(1200px 600px at 20% -10%, #2b1f6b 0%, transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, #5b1f5e 0%, transparent 55%), var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+.avatar-head { transform-origin: 100px 140px; transform-box: view-box; }
+.avatar-idle .avatar-head { animation: sway 6s ease-in-out infinite; }
+.avatar-speaking .avatar-head { animation: talk 2.4s ease-in-out infinite; }
+.avatar-listening .avatar-head { transform: rotate(-4deg) translateY(1px); transition: transform 400ms ease; }
+.avatar-thinking .avatar-head { transform: rotate(3deg) translateY(-1px); transition: transform 400ms ease; }
+.avatar-body { animation: breathe 4s ease-in-out infinite; transform-origin: 100px 200px; transform-box: view-box; }
+
+@keyframes sway { 0%,100% { transform: rotate(0) } 30% { transform: rotate(1.6deg) } 70% { transform: rotate(-1.4deg) } }
+@keyframes talk { 0%,100% { transform: rotate(0) translateY(0) } 25% { transform: rotate(1.8deg) translateY(-1px) } 50% { transform: rotate(-1deg) } 75% { transform: rotate(1.2deg) translateY(1px) } }
+@keyframes breathe { 0%,100% { transform: scale(1) } 50% { transform: scale(1.012) } }
+
+.avatar-pulse { animation: pulse 1.4s ease-out infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255,255,255,.55) } 100% { box-shadow: 0 0 0 26px rgba(255,255,255,0) } }
+.avatar-glow { box-shadow: 0 0 60px 6px rgba(167, 139, 250, .45); }
+
+.typing-dot { animation: bounce 1s infinite ease-in-out; }
+@keyframes bounce { 0%,80%,100% { transform: translateY(0); opacity: .5 } 40% { transform: translateY(-4px); opacity: 1 } }
+
+.fade-up { animation: fadeUp .35s ease both; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+
+.wave span { animation: wave 1s ease-in-out infinite; }
+@keyframes wave { 0%,100% { transform: scaleY(.3) } 50% { transform: scaleY(1) } }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
