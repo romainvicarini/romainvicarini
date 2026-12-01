@@ -11,5 +11,6 @@ Engineering student at JUNIA HEI in Lille and co-founder of [BurstFlow](https://
 
 - [**oris-local**](https://github.com/romainvicarini/oris-local): a voice assistant for Windows that runs its model, speech recognition and voice locally, routes requests from fixed rules up to paid APIs, and confirms every external write.
 - [**stock-game-copilot**](https://github.com/romainvicarini/stock-game-copilot): Monte Carlo of a 1,100-player trading competition to pick the portfolio most likely to finish first, with walk-forward backtests that rejected every directional signal.
+- [**murmure**](https://github.com/romainvicarini/murmure): hold-to-talk dictation for Windows with LLM cleanup, pasted at the cursor in any app. My rebuild of the Wispr Flow experience.
 
 **Contact**: rom1vicarini@gmail.com
